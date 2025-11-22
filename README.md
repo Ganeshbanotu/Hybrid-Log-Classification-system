@@ -265,8 +265,9 @@ MIT License - see `LICENSE` file for details.
 
 ## 🙏 Acknowledgments
 
-- Built with ❤️ by **Ritesh**
+- Built with ❤️ by **Ganesh**
 - Powered by **DBSCAN**, **BERT**, and **DeepSeek** on **Groq Cloud**
 - Special thanks to the open-source community
 
 ---
+
